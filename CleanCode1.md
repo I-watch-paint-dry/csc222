@@ -20,10 +20,8 @@ When a person needs to go fast, their code should be clean. Even though it doesn
 
 
 ## What is clean code? Tell us what Bjarne Stroustrup, Grady Booch, Michael Feathers, and Ward Cunningham have to say on the matter. Look up Curly's Law and tell us how it relates to the previous question.
-
+Clean code is when a programmer puts in the love and care to make sure that their work is sustainable over a long period of time. Code needs to be simple, effective, and easy to read. Curly's law states that code should have one clear purpose and enact solely on said purpose. This avoids unnessecary complexity and ensures that anyone could figure out the objectives of the code.
 
 
 ## Finally, Uncle Bob leaves us with The Boy Scout Rule. What is that, and why do you think Uncle Bob ends with it?
-
-
-
+The boy scout rule is: "leave the world better then you found it." However, this also applies to code. When a person works on code, they should do their best to make it cleaner rather than messier.
