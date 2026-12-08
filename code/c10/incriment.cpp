@@ -1,30 +1,13 @@
-#include <iostream>
-using namespace std;
-
-struct A
+void increment(Time& time, double secs)
 {
-    char a;
-    char b;
-};
+    time.second += secs;
 
-struct B
-{
-    char a;
-    double b;
-};
-
-struct C
-{
-    A a;
-    B b;
-};
-
-int main() {
-    A a = {'a', 'A'};
-    B b = {'B', 3.14};
-    C c = {{'c', 'C'}, {'d', 4.9}};
-    cout << "sizeof(a) is: " << sizeof(a) << endl;
-    cout << "sizeof(b) is: " << sizeof(b) << endl;
-    cout << "sizeof(c) is: " << sizeof(c) << endl;
-    return 0;
+    while (time.second >= 60.0) {
+        time.second -= 60.0;
+        time.minute += 1;
+    }
+    while (time.minute >= 60) {
+        time.minute -= 60;
+        time.hour += 1;
+    }
 }
