@@ -2,8 +2,22 @@
 #include <iostream>
 #include <string>
 #include <doctest.h>
-#include "Fraction.h"
 using namespace std;
+
+class Fraction {
+	int numerator;
+	int denominator;
+	return numerator / denominator;
+}
+
+double Fraction::numerator(void){
+	return 0;
+}
+
+double Fraction::denominator(void){
+	return 0;
+}
+
 
 TEST_CASE("Test can create Fractions using two constructors") {
     Fraction f1;
