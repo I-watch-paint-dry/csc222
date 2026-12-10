@@ -7,15 +7,15 @@ using namespace std;
 class Fraction {
 	int numerator;
 	int denominator;
-	return numerator / denominator;
+
+	double getnumerator(int numerator);
+	double getdenominator(int denominator);
+	double makefraction(int numerator, int denominator);
 }
 
-double Fraction::numerator(void){
-	return 0;
-}
-
-double Fraction::denominator(void){
-	return 0;
+void  Fraction::makefraction{
+	double frac = int numerator / int denominator;
+	return frac;
 }
 
 
